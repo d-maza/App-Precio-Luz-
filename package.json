@@ -39,7 +39,7 @@
     "@angular-eslint/schematics": "20.4.0",
     "@angular-eslint/template-parser": "20.4.0",
     "@angular/cli": "20.3.20",
-    "@angular/compiler": "20.3.18",
+    "@angular/compiler": "20.3.25",
     "@angular/compiler-cli": "20.3.18",
     "@angular/language-service": "20.3.18",
     "@capacitor/cli": "4.7.3",
